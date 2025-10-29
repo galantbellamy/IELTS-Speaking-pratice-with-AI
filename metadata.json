@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Speaking Practice AI",
+  "description": "An interactive web application that leverages the Gemini 2.5 Native Audio (Live API) to help users practice for the IELTS speaking exam. Users can converse with an AI tutor, select different accents, and receive real-time audio responses and transcriptions to improve their score.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
